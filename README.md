@@ -42,4 +42,4 @@ The analysis was conducted using Excel, including data structuring, percentage c
 
 ## Data Source
 
-Kaggle – Environmental Impact of Food Production (based on Our World in Data)
+Kaggle – Environmental Impact of Food Production (based on Our World in Data), https://www.kaggle.com/datasets/selfvivek/environment-impact-of-food-production/data
